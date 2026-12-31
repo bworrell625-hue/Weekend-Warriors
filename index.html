@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b13">
+<title>Weekend Warriors | Bowl Season 2026</title>
+<style>
+:root{--bg:#061810;--panel:#0c2a1e;--panel2:#103626;--gold:#e5b52f;--gold2:#f5d778;--cream:#f5f2e8;--muted:#a7beb1;--line:#28523e;--red:#d85d55;--green:#42b77a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#17432e 0%,var(--bg) 58%);color:var(--cream);font-family:Inter,Arial,Helvetica,sans-serif}
+header{padding:34px 22px 22px;max-width:1200px;margin:auto}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.8rem,8vw,5.8rem);line-height:.92;letter-spacing:-.055em;margin:13px 0 12px;font-weight:950;text-transform:uppercase}
+.sub{color:var(--muted);font-size:clamp(1rem,2.5vw,1.25rem);font-weight:600}.topline{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--muted);font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+main{max-width:1200px;margin:auto;padding:0 22px 50px}
+.hero{position:relative;overflow:hidden;border:2px solid var(--gold);border-radius:24px;background:linear-gradient(135deg,rgba(18,63,42,.96),rgba(5,25,17,.98));padding:clamp(24px,5vw,54px);text-align:center;box-shadow:0 20px 70px #0006}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 12%,#ffffff08 12.2% 12.5%);pointer-events:none}
+.hero>*{position:relative}.trophy{font-size:clamp(3.5rem,10vw,6.5rem);filter:drop-shadow(0 8px 18px #dba82d55)}
+.kicker{color:var(--gold);font-size:.8rem;font-weight:900;letter-spacing:.24em;text-transform:uppercase;margin:12px 0}
+.hero h2{font-size:clamp(2rem,6vw,4rem);line-height:1.02;margin:10px auto 12px;max-width:800px;text-transform:uppercase;font-weight:950;letter-spacing:-.035em}
+.hero p{color:var(--muted);font-weight:600;margin:0 0 28px}
+.matchup{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;max-width:760px;margin:0 auto}
+.side{min-width:0}.initial{width:66px;height:66px;margin:0 auto 12px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:#145336;color:var(--gold2);font-size:1.2rem;font-weight:950}
+.team{font-size:clamp(1.05rem,3vw,1.65rem);font-weight:900;overflow-wrap:anywhere}.owner{color:var(--muted);font-size:.88rem;margin-top:5px}.score{color:var(--gold2);font-size:clamp(1.2rem,3vw,2rem);font-weight:950;margin-top:8px}.vs{font-weight:950;color:var(--gold);font-size:1.2rem}
+.sectionhead{display:flex;align-items:end;gap:18px;margin:42px 0 17px}.sectionhead h3{font-size:clamp(1.5rem,4vw,2.2rem);margin:0;text-transform:uppercase;letter-spacing:-.03em}.sectionhead span{color:var(--muted);letter-spacing:.2em;font-weight:800;font-size:.75rem;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:8px;flex:1}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#103424,#092218);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 30px #0003;min-width:0}
+.card.feature{border-color:#b98e22;box-shadow:0 0 0 1px #b98e2240,0 12px 30px #0003}
+.cardhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.bowl{font-weight:950;text-transform:uppercase;letter-spacing:.045em;font-size:1.05rem}.tag{font-size:.65rem;font-weight:900;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);border:1px solid #8a6c20;border-radius:99px;padding:6px 9px;white-space:nowrap}
+.teamrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid #ffffff12}.teamrow:first-of-type{border-top:0}
+.teamname{font-weight:850;overflow-wrap:anywhere}.meta{font-size:.78rem;color:var(--muted);margin-top:3px}.pts{font-size:1.2rem;font-weight:950;color:var(--gold2);white-space:nowrap}
+.winner .teamname:after{content:"  WINNER";font-size:.6rem;color:var(--green);letter-spacing:.1em}
+.empty{color:var(--muted);font-size:.9rem;padding:12px 0}
+.status{color:var(--muted);font-size:.78rem;margin-top:14px}.refresh{cursor:pointer;background:#123b29;color:var(--cream);border:1px solid var(--line);padding:10px 15px;border-radius:99px;font-weight:800}
+footer{max-width:1200px;margin:auto;padding:0 22px 40px;color:#7f9b8c;font-size:.78rem;line-height:1.6}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.hero{padding:24px 15px}.matchup{gap:5px}.initial{width:54px;height:54px}.sectionhead{margin-top:32px}.topline{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+ <div class="topline"><div class="eyebrow">Weekend Warriors · 2026 Playoffs</div><div class="pill" id="league-status">Connecting to Sleeper…</div></div>
+ <h1>Bowl Season</h1>
+ <div class="topline"><div class="sub" id="subtitle">Six teams · Weeks 15–17 · Every game before the title gets its own bowl</div><button class="refresh" onclick="loadAll()">↻ Refresh scores</button></div>
+</header>
+<main>
+ <section class="hero" id="champion">
+  <div class="trophy">🏆</div><div class="kicker">Week 17 · The Title Game</div>
+  <h2>Weekend Warriors Championship</h2><p>The championship trophy is on the line</p>
+  <div class="matchup"><div class="side"><div class="initial">WW</div><div class="team">Finalist One</div><div class="owner">Awaiting bracket data</div></div><div class="vs">VS</div><div class="side"><div class="initial">WW</div><div class="team">Finalist Two</div><div class="owner">Awaiting bracket data</div></div></div>
+ </section>
+ <div class="sectionhead"><h3>Postseason Bowls</h3><span>Official Weekend Warriors Series</span></div>
+ <section class="grid" id="bowls"><div class="card"><div class="empty">Loading your league bracket…</div></div></section>
+</main>
+<footer>Unofficial companion display for your Sleeper league. League scoring, standings and results remain managed by Sleeper. Scores refresh when you tap Refresh scores. Bowl labels are custom presentation names and do not change Sleeper settings.</footer>
+<script>
+const LEAGUE_ID="1314554292237000704";
+const API="https://api.sleeper.app/v1";
+const TEAM_BOWLS=[
+ {a:"go pack go",b:"tribal chief",name:"The Cheesehead Bowl"},
+ {a:"dawg daddy",b:"hanging with hernandez",name:"The Athens Bowl"}
+];
+const $=s=>document.querySelector(s);
+const clean=s=>(s||"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const initials=s=>(s||"WW").trim().split(/\s+/).slice(0,2).map(x=>x[0]).join("").toUpperCase();
+async function get(path){const endpoint=path?`${API}/league/${LEAGUE_ID}/${path}`:`${API}/league/${LEAGUE_ID}`;const r=await fetch(endpoint);if(!r.ok)throw Error(`Sleeper API returned ${r.status} for ${path}`);return r.json()}
+function findBowl(a,b,match){
+ const x=clean(a),y=clean(b);
+ for(const q of TEAM_BOWLS)if((x.includes(clean(q.a))&&y.includes(clean(q.b)))||(y.includes(clean(q.a))&&x.includes(clean(q.b))))return q.name;
+ if(match.p===1)return "Weekend Warriors Championship";
+ if(match.p===3)return "The Bronze Bowl";
+ if(match.p===5||match.p===7)return "The Mayhem Bowl";
+ return match.r===1?"Opening Round Bowl":match.r===2?"Semifinal Bowl":"Postseason Bowl";
+}
+function teamFor(rosterId,rosters,users){
+ if(rosterId==null)return {name:"TBD",owner:"Awaiting matchup",record:"",initial:"?"};
+ const r=rosters.find(x=>x.roster_id===rosterId),u=users.find(x=>x.user_id===r?.owner_id);
+ const name=u?.metadata?.team_name||u?.display_name||`Roster ${rosterId}`;
+ const s=r?.settings||{};
+ return {name,owner:u?.display_name||"",record:`${s.wins??0}-${s.losses??0}`,initial:initials(name)};
+}
+async function loadAll(){
+ $("#league-status").textContent="Updating…";
+ try{
+  const [league,users,rosters,winners,losers]=await Promise.all([
+   get(""),get("users"),get("rosters"),get("winners_bracket"),get("losers_bracket")
+  ]);
+  const name=league.name||"Weekend Warriors";
+  $("#league-status").textContent=name;
+  const total=league.total_rosters||6;
+  const start=league.settings?.playoff_week_start||15;
+  $("#subtitle").textContent=`${total} teams · Weeks ${start}–${start+2} · Every game before the title gets its own bowl`;
+  const all=[...(winners||[]),...(losers||[])];
+  const byId=new Map(all.map(m=>[m.m,m]));
+  const scored={};
+  const weeks=[start,start+1,start+2,start+3];
+  await Promise.all(weeks.map(async w=>{try{scored[w]=await get(`matchups/${w}`)}catch(e){scored[w]=[]}}));
+  function scoreFor(rosterId,week){
+   const row=(scored[week]||[]).find(x=>x.roster_id===rosterId);
+   return row?.custom_points??row?.points??null;
+  }
+  function weekFor(m){return start+Math.max(0,(m.r||1)-1)}
+  function resolve(slot,from,bracket){
+   if(typeof slot==="number")return slot;
+   if(from){const src=bracket.find(x=>x.m===(from.w??from.l));return src?(from.w?src.w:src.l):null}
+   if(slot&&typeof slot==="object"){const src=bracket.find(x=>x.m===(slot.w??slot.l));return src?(slot.w?src.w:src.l):null}
+   return null;
+  }
+  const cards=[];
+  for(const m of all){
+   const bracket=(winners||[]).some(x=>x.m===m.m)?winners:losers;
+   const id1=resolve(m.t1,m.t1_from,bracket),id2=resolve(m.t2,m.t2_from,bracket);
+   const t1=teamFor(id1,rosters,users),t2=teamFor(id2,rosters,users);
+   const week=weekFor(m),s1=scoreFor(id1,week),s2=scoreFor(id2,week);
+   const title=findBowl(t1.name,t2.name,m);
+   const played=m.w!=null;
+   cards.push({m,t1,t2,s1,s2,week,title,played,winner:m.w});
+  }
+  cards.sort((a,b)=>a.week-b.week || (a.m.m-b.m.m));
+  const final=cards.find(x=>x.m.p===1)||cards.find(x=>x.m.r===Math.max(...cards.map(y=>y.m.r)));
+  if(final){
+   const f1=final.t1,f2=final.t2;
+   $("#champion").innerHTML=`<div class="trophy">🏆</div><div class="kicker">Week ${final.week} · The Title Game</div><h2>Weekend Warriors Championship</h2><p>The championship trophy is on the line</p><div class="matchup"><div class="side"><div class="initial">${f1.initial}</div><div class="team">${f1.name}</div><div class="owner">${f1.owner} · ${f1.record}</div><div class="score">${final.s1==null?"—":Number(final.s1).toFixed(2)}</div></div><div class="vs">VS</div><div class="side"><div class="initial">${f2.initial}</div><div class="team">${f2.name}</div><div class="owner">${f2.owner} · ${f2.record}</div><div class="score">${final.s2==null?"—":Number(final.s2).toFixed(2)}</div></div></div>`;
+  }
+  $("#bowls").innerHTML=cards.map(c=>{
+   const win1=c.winner===c.m.t1,win2=c.winner===c.m.t2;
+   return `<article class="card ${c.m.p===1?"feature":""}"><div class="cardhead"><div class="bowl">${c.title}</div><div class="tag">Week ${c.week}</div></div>
+   <div class="teamrow ${win1?"winner":""}"><div><div class="teamname">${c.t1.name}</div><div class="meta">${c.t1.owner} · ${c.t1.record}</div></div><div class="pts">${c.s1==null?"—":Number(c.s1).toFixed(2)}</div></div>
+   <div class="teamrow ${win2?"winner":""}"><div><div class="teamname">${c.t2.name}</div><div class="meta">${c.t2.owner} · ${c.t2.record}</div></div><div class="pts">${c.s2==null?"—":Number(c.s2).toFixed(2)}</div></div>
+   <div class="status">${c.played?"Final · Sleeper bracket result recorded":"Matchup · Scores from Sleeper when available"}</div></article>`;
+  }).join("")||'<div class="card"><div class="empty">Sleeper has not returned a playoff bracket for this league yet.</div></div>';
+ }catch(e){
+  $("#league-status").textContent="Connection issue";
+  $("#bowls").innerHTML=`<div class="card"><div class="bowl">Could not load league data</div><p class="meta">${e.message}. Open this page with an internet connection and try Refresh scores.</p><p class="meta">The Sleeper API is read-only and does not require a password.</p></div>`;
+ }
+}
+loadAll();
+</script>
+</body></html>
